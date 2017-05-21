@@ -14,20 +14,15 @@ Welcome to the open-event-orga-server wiki!
 | [harshitagupta30](https://github.com/harshitagupta30)  |   |
 | [sumedh123](https://github.com/sumedh123)  |   |
 | [utkarshnath](https://github.com/utkarshnath)  |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| [iamareebjamal](https://github.com/iamareebjamal)  |   |
+| [mejariamol](https://github.com/mejariamol)  |   |
+| [Ronak-59](https://github.com/Ronak-59)  |   |
+| [LuD1161](https://github.com/LuD1161)  |   |
+| [magdalenesuo](https://github.com/magdalenesuo)  |   |
+| [SaptakS](https://github.com/SaptakS)  |   |
+| [enigmaeth](https://github.com/enigmaeth)  |   |
+| [poush](https://github.com/poush)  |   |
+| [shubham-padia](https://github.com/shubham-padia)  |   |
+| [Princu7](https://github.com/Princu7)  |   |
 
 
-
-[iamareebjamal](https://github.com/iamareebjamal)
-[mejariamol](https://github.com/mejariamol)
-[Ronak-59](https://github.com/Ronak-59)
-[LuD1161](https://github.com/LuD1161)
-[magdalenesuo](https://github.com/magdalenesuo)
-[SaptakS](https://github.com/SaptakS)
-[enigmaeth](https://github.com/enigmaeth)
-[poush](https://github.com/poush)
-[shubham-padia](https://github.com/shubham-padia)
-[Princu7](https://github.com/Princu7)
