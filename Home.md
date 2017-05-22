@@ -4,7 +4,7 @@ Welcome to the open-event-orga-server wiki!
 |---|---|
 | [shreyasnbhat](https://github.com/shreyasnbhat)  |   |
 | [rohanagarwal94](https://github.com/rohanagarwal94)  |   |
-| [Shailesh351](https://github.com/Shailesh351)  |   |
+| [Shailesh351](https://github.com/Shailesh351)  | https://openevent.ml/  |
 | [arp95](https://github.com/arp95)  |   |
 | [mahikaw](https://github.com/mahikaw)  |   |
 | [heysadboy](https://github.com/heysadboy)  |   |
