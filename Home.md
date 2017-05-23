@@ -21,8 +21,7 @@ Welcome to the open-event-orga-server wiki!
 | [magdalenesuo](https://github.com/magdalenesuo)  |   |
 | [SaptakS](https://github.com/SaptakS)  |   |
 | [enigmaeth](https://github.com/enigmaeth)  |   |
-| [poush](https://github.com/poush)  |   |
+| [poush](https://github.com/poush)  | https://theeventor.ga  |
 | [shubham-padia](https://github.com/shubham-padia)  | http://104.198.101.205:8080/  |
 | [Princu7](https://github.com/Princu7)  |   |
-
 
