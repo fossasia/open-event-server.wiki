@@ -8,7 +8,7 @@ Welcome to the open-event-orga-server wiki!
 | [arp95](https://github.com/arp95)  |   |
 | [mahikaw](https://github.com/mahikaw)  |   |
 | [heysadboy](https://github.com/heysadboy)  |   |
-| [CosmicCoder96](https://github.com/CosmicCoder96)  | |
+| [CosmicCoder96](https://github.com/CosmicCoder96)  |https://orga.gq/ |
 | [anu-007](https://github.com/anu-007)  |   |
 | [geekyd](https://github.com/geekyd)  |   |
 | [harshitagupta30](https://github.com/harshitagupta30)  |   |
