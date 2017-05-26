@@ -17,7 +17,7 @@ Welcome to the open-event-orga-server wiki!
 | [iamareebjamal](https://github.com/iamareebjamal)  |   |
 | [mejariamol](https://github.com/mejariamol)  |   |
 | [Ronak-59](https://github.com/Ronak-59)  |   |
-| [LuD1161](https://github.com/LuD1161)  |   |
+| [LuD1161](https://github.com/LuD1161)  | http://open-event.tk/  |
 | [magdalenesuo](https://github.com/magdalenesuo)  |   |
 | [SaptakS](https://github.com/SaptakS)  |   |
 | [enigmaeth](https://github.com/enigmaeth)  |   |
