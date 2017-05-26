@@ -3,7 +3,7 @@ Welcome to the open-event-orga-server wiki!
 | Contributor  | Google Cloud Server  |
 |---|---|
 | [shreyasnbhat](https://github.com/shreyasnbhat)  |   |
-| [rohanagarwal94](https://github.com/rohanagarwal94)  |   |
+| [rohanagarwal94](https://github.com/rohanagarwal94)  | https://orga.ml/  |
 | [Shailesh351](https://github.com/Shailesh351)  | https://openevent.ml/  |
 | [arp95](https://github.com/arp95)  |   |
 | [mahikaw](https://github.com/mahikaw)  |   |
