@@ -18,7 +18,7 @@ Welcome to the open-event-orga-server wiki!
 | [mejariamol](https://github.com/mejariamol)  |   |
 | [Ronak-59](https://github.com/Ronak-59)  |   |
 | [LuD1161](https://github.com/LuD1161)  | http://open-event.tk/  |
-| [magdalenesuo](https://github.com/magdalenesuo)  |   |
+| [magdalenesuo](https://github.com/magdalenesuo)  | https://openeventor.ga/  |
 | [SaptakS](https://github.com/SaptakS)  |   |
 | [enigmaeth](https://github.com/enigmaeth)  |   |
 | [poush](https://github.com/poush)  | https://theeventor.ga  |
