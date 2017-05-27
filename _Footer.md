@@ -1,0 +1,1 @@
+Open Event - An open way to manage your events
