@@ -27,7 +27,7 @@ These are all the kubernetes instances deployed by GSoC 2017 students
 | [Ronak-59](https://github.com/Ronak-59)  |   |
 | [LuD1161](https://github.com/LuD1161)  | http://open-event.tk/  |
 | [magdalenesuo](https://github.com/magdalenesuo)  | https://openeventor.ga/  |
-| [SaptakS](https://github.com/SaptakS)  |   |
+| [SaptakS](https://github.com/SaptakS)  | https://saptaks.tk/ |
 | [enigmaeth](https://github.com/enigmaeth)  |   |
 | [poush](https://github.com/poush)  | https://theeventor.ga  |
 | [shubham-padia](https://github.com/shubham-padia)  | http://104.198.101.205:8080/  |
