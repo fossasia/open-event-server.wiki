@@ -6,7 +6,7 @@
     - Pagination 
 - The documentation can be found at http://flask-rest-jsonapi.readthedocs.io/en/latest/. 
 - The extension depends heavily upon [marshmallow-jsonapi (docs)](http://marshmallow-jsonapi.readthedocs.io/en/latest/) which in turn depends upon [marshmallow (docs)](http://marshmallow.readthedocs.io/en/latest/).
-- Do not forget to refer [marshmollow documentaion](http://marshmallow.readthedocs.io/en/latest/) in case of any difficulties, it will help a lot.
+- Do not forget to refer [marshmallow documentation](http://marshmallow.readthedocs.io/en/latest/) in case of any difficulties, it will help a lot.
 - As some modifications were required in the framework, and getting them merged in the original library may take some time, so the modified copy will be kept at https://github.com/shubham-padia/flask-rest-jsonapi/ for a very short amount of time.
 - Do not hesitate to tinker with the code of `flask-rest-jsonapi`, in case of any difficulties, the source code will help you understand what is actually going on.
 - For any new endpoint you define, make sure you add it [here](https://github.com/fossasia/open-event-orga-server/blob/nextgen/app/api/__init__.py) .
