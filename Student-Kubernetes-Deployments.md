@@ -22,7 +22,7 @@ These are all the kubernetes instances deployed by GSoC 2017 students
 | [harshitagupta30](https://github.com/harshitagupta30)  |   |
 | [sumedh123](https://github.com/sumedh123)  |   |
 | [utkarshnath](https://github.com/utkarshnath)  |   |
-| [iamareebjamal](https://github.com/iamareebjamal)  |   |
+| [iamareebjamal](https://github.com/iamareebjamal)  | http://openevent.tk/ |
 | [mejariamol](https://github.com/mejariamol)  | https://myopev.tk/ |
 | [Ronak-59](https://github.com/Ronak-59)  |   |
 | [LuD1161](https://github.com/LuD1161)  | http://open-event.tk/  |
