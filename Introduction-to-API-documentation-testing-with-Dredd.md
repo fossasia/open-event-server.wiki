@@ -12,7 +12,9 @@ Please check out the entire flow [here](http://dredd.readthedocs.io/en/latest/ho
 
 What Dredd does out of the box is make requests to the api and validate the response to the one written in the docs. But for populating database for each request, we require to executing some code before and after each request. For this Dredd provides an Api which can be then accessed by the language specific hooks.  Hooks are code blocks executed in defined stage of execution lifecycle. In the hooks code you have an access to compiled HTTP transaction object which you can modify.
 
-Please remember that dredd is essentially a testing framework to make sure that the docs are correct according to the API. But as we're implementing flask-rest-jsonapi which handles the data modifications out of the box, we will be testing whether the API does those functions as expected or not. But remember that Dredd is not a alternative for unit testing. EACH OF THE VALIDATION FUNCTIONS, PERMISSION DECORATORS AND THE HELPER FUNCTIONS SHOULD HAVE THEIR OWN SET OF UNIT TESTS. Testing of the aforementioned entities should not be done in Dredd in any case. Isolated testing of all entities is necessary.
+Please remember that dredd is essentially a testing framework to make sure that the docs are correct according to the API. But as we're implementing flask-rest-jsonapi which handles the data modifications out of the box, we will be testing whether the API does those functions as expected or not. 
+
+But remember that Dredd is not a alternative for unit testing. EACH OF THE VALIDATION FUNCTIONS, PERMISSION DECORATORS AND THE HELPER FUNCTIONS SHOULD HAVE THEIR OWN SET OF UNIT TESTS. Testing of the aforementioned entities should not be done in Dredd in any case. Isolated testing of all entities is necessary.
 
 The configuration of dredd is stored in a dredd.yml, please have a look in the official docs for more. The awesome [Apiary test reporter](https://help.apiary.io/tools/automated-testing/testing-reporter/) makes it really easy to analyze the errors.
 
