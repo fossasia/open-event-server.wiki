@@ -15,9 +15,9 @@ What Dredd does out of the box is make requests to the api and validate the resp
 
 ### It is not a replacement to unit tests: 
 
-Please remember that dredd is essentially a testing framework to make sure that the docs are correct according to the API. But as we're implementing flask-rest-jsonapi which handles the data modifications out of the box, we will be testing whether the API does those functions as expected or not. 
+Please remember that dredd is essentially a testing framework to make sure that the docs are correct according to the API. **Remember that dredd does not check the value of attributes in the response with that mentioned in the API docs**
 
-But remember that Dredd is not a alternative for unit testing. **Each of the validation functions, permission decorators and helpers should have their own set of unit tests**. Testing of the aforementioned entities should not be done in Dredd in any case. Isolated testing of all entities is necessary.
+But remember that Dredd is not a alternative for unit testing. **Each of the validation functions, permission decorators, helpers and functions defined inside `models/` should have their own set of unit tests**. Testing of the aforementioned entities should not be done in Dredd in any case. Isolated testing of all entities is necessary.
 
 The configuration of dredd is stored in a dredd.yml, please have a look in the official docs for more. The awesome [Apiary test reporter](https://help.apiary.io/tools/automated-testing/testing-reporter/) makes it really easy to analyze the errors.
 
