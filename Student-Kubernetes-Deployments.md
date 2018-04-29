@@ -1,6 +1,6 @@
-The kubernetes configuration has been refactored and updated (the updated config and guide can be found in the `nextgen` branch).
-- Config -> https://github.com/fossasia/open-event-orga-server/tree/nextgen/kubernetes
-- Guide -> https://github.com/fossasia/open-event-orga-server/blob/nextgen/docs/installation/gce-kubernetes.md 
+The kubernetes configuration has been refactored and updated (the updated config and guide can be found in the `development` branch).
+- Config -> https://github.com/fossasia/open-event-server/tree/development/kubernetes
+- Guide -> https://github.com/fossasia/open-event-server/blob/development/docs/installation/gce-kubernetes.md 
 
 ---
 
