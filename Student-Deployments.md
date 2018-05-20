@@ -8,7 +8,13 @@ These are all the kubernetes instances deployed by GSoC students
 
 > If you're a student, please add yours too. :)
 
+## Standard Server
+
 | Contributor  | Backend Server  | Front-end Server
 |---|---|---|
 | [Github User Name](https://github.com/fossasia)  | Link to Backend  | Link to Frontend |
 
+## Kubernetes Deployment
+| Contributor  | Backend Server  | Front-end Server
+|---|---|---|
+| [Github User Name](https://github.com/fossasia)  | Link to Backend  | Link to Frontend 
