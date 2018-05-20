@@ -12,7 +12,7 @@ These are all the kubernetes instances deployed by GSoC students
 
 | Contributor  | Backend Server  | Front-end Server
 |---|---|---|
-| [Github User Name](https://github.com/fossasia)  | Link to Backend  | Link to Frontend |
+| [bhaveshAn](https://github.com/bhaveshAn)  | https://whispering-forest-42653.herokuapp.com/  | Link to Frontend |
 
 ## Kubernetes Deployment
 | Contributor  | Backend Server  | Front-end Server
