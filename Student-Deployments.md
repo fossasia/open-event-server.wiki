@@ -14,6 +14,7 @@ These are all the kubernetes instances deployed by GSoC students
 |---|---|---|
 | [bhaveshAn](https://github.com/bhaveshAn)  | https://whispering-forest-42653.herokuapp.com/  | Link to Frontend |
 | [srv-twry](https://github.com/srv-twry)  | https://open-event-server-dev-srv-twry.herokuapp.com/  | Link to Frontend |
+| [max](https://github.com/maxlorenz) | [limitless-taiga-36101.herokuapp.com](https://limitless-taiga-36101.herokuapp.com/) | Link to Frontend |
 
 ## Kubernetes Deployment
 | Contributor  | Backend Server  | Front-end Server
