@@ -18,6 +18,7 @@ These are all the kubernetes instances deployed by GSoC students
 |[mayank8318](https://github.com/mayank8318)|[https://open-event-server-dev-mayank.herokuapp.com/](https://open-event-server-dev-mayank.herokuapp.com/)| [https://mayank8318.github.io/open-event-frontend/](https://mayank8318.github.io/open-event-frontend/)|
 | [schedutron](https://github.com/schedutron) | [open-event-server-schedutron.herokuapp.com](https://open-event-server-schedutron.herokuapp.com) | Link to Frontend |
 | [pradeepgangwar](https://github.com/pradeepgangwar) | [open-event-server-pradeep.herokuapp.com](https://open-event-server-pradeep.herokuapp.com) | Link to Frontend |
+| [nikit19](https://github.com/nikit19) | [open-event-server-nikit.herokuapp.com](https://open-event-server-nikit.herokuapp.com/) | Link to Frontend |
 
 ## Kubernetes Deployment
 | Contributor  | Backend Server  | Front-end Server
