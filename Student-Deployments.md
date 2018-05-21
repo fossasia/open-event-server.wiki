@@ -16,6 +16,7 @@ These are all the kubernetes instances deployed by GSoC students
 | [srv-twry](https://github.com/srv-twry)  | https://open-event-server-dev-srv-twry.herokuapp.com/  | Link to Frontend |
 | [max](https://github.com/maxlorenz) | [limitless-taiga-36101.herokuapp.com](https://limitless-taiga-36101.herokuapp.com/) | Link to Frontend |
 |[mayank8318](https://github.com/mayank8318)|[https://open-event-server-dev-mayank.herokuapp.com/](https://open-event-server-dev-mayank.herokuapp.com/)| Link to Frontend|
+| [schedutron](https://github.com/schedutron) | [open-event-server-schedutron.herokuapp.com](https://open-event-server-schedutron.herokuapp.com) | Link to Frontend |
 
 ## Kubernetes Deployment
 | Contributor  | Backend Server  | Front-end Server
