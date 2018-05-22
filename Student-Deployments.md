@@ -22,6 +22,7 @@ These are all the kubernetes instances deployed by GSoC students
 | [simarsingh24](https://github.com/simarsingh24) | [https://foss-server.herokuapp.com/](https://foss-server.herokuapp.com/) | Link to Frontend |
 | [sridharjajoo](https://github.com/sridharjajoo) | [https://open-event-server-dev-sridhar.herokuapp.com/](https://open-event-server-dev-sridhar.herokuapp.com/) | Link to Frontend |
 | [mishuvs](https://github.com/mishuvs) | [https://open-event-server-vaibhav.herokuapp.com/](https://open-event-server-vaibhav.herokuapp.com/) | Link to Frontend |
+| [ritikamotwani](https://github.com/ritikamotwani) | [https://open-event-server-ritika.herokuapp.com/](https://open-event-server-ritika.herokuapp.com/) | Link to Frontend |
 ## Kubernetes Deployment
 | Contributor  | Backend Server  | Front-end Server
 |---|---|---|
