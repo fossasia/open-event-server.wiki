@@ -23,6 +23,7 @@ These are all the kubernetes instances deployed by GSoC students
 | [sridharjajoo](https://github.com/sridharjajoo) | [https://open-event-server-dev-sridhar.herokuapp.com/](https://open-event-server-dev-sridhar.herokuapp.com/) | Link to Frontend |
 | [mishuvs](https://github.com/mishuvs) | [https://open-event-server-vaibhav.herokuapp.com/](https://open-event-server-vaibhav.herokuapp.com/) | Link to Frontend |
 | [ritikamotwani](https://github.com/ritikamotwani) | [https://open-event-server-ritika.herokuapp.com/](https://open-event-server-ritika.herokuapp.com/) | Link to Frontend |
+| [Kreijstal](http://github.com/Kreijstal) | [Link to Backend](http://domis.sytes.net:10002/) | [Link to Frontend](http://domis.sytes.net:10003/) |
 ## Kubernetes Deployment
 | Contributor  | Backend Server  | Front-end Server
 |---|---|---|
