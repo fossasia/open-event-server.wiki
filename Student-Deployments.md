@@ -12,7 +12,7 @@ These are all the kubernetes instances deployed by GSoC students
 
 | Contributor  | Backend Server  | Front-end Server
 |---|---|---|
-| [bhaveshAn](https://github.com/bhaveshAn)  | https://whispering-forest-42653.herokuapp.com/  | Link to Frontend |
+| [bhaveshAn](https://github.com/bhaveshAn)  | https://oe-server-bhavesh.herokuapp.com  | Link to Frontend |
 | [srv-twry](https://github.com/srv-twry)  | https://open-event-server-dev-srv-twry.herokuapp.com/  | https://srv-twry.github.io/open-event-frontend/ |
 | [max](https://github.com/maxlorenz) | [limitless-taiga-36101.herokuapp.com](https://limitless-taiga-36101.herokuapp.com/) | Link to Frontend |
 |[mayank8318](https://github.com/mayank8318)|[https://open-event-server-dev-mayank.herokuapp.com/](https://open-event-server-dev-mayank.herokuapp.com/)| [https://mayank8318.github.io/open-event-frontend/](https://mayank8318.github.io/open-event-frontend/)|
