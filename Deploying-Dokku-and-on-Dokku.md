@@ -47,6 +47,12 @@ git remote add dokku dokku@dokku.fossasia.org:open-event
 git push dokku development
 ```
 
+Enable HTTPS:
+
+```bash
+dokku letsencrypt open-event
+```
+
 Result:
 
 ```
